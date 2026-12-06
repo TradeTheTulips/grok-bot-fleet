@@ -1,0 +1,20 @@
+# Example schedule for heartbeat_watch.py.
+# Not a real household. Copy it and replace the rows.
+# timezone_offset is the owner's local offset. It names no place.
+# Quote due_by so it stays an HH:MM string.
+timezone_offset: "-05:00"
+grace_minutes: 15
+routines:
+  - bot: lead-desk
+    routine: morning-brief
+    cadence: daily
+    due_by: "07:30"
+  - bot: work-mail
+    routine: inbox-watch
+    cadence: daily
+    due_by: "08:00"
+  - bot: chief-of-staff
+    routine: rules-drift
+    cadence: weekly
+    weekday: sun
+    due_by: "18:00"

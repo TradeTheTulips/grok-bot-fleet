@@ -1,0 +1,4 @@
+# Scripts import PyYAML and the Python 3 standard library.
+# pytest runs the tests and is not imported by the scripts.
+PyYAML>=6
+pytest>=8

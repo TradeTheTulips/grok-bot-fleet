@@ -1,0 +1,4 @@
+# Example log. Not a real household.
+2026-12-07T07:05:00-05:00	lead-desk	morning-brief	ok	example brief handed to print
+2026-12-07T07:40:00-05:00	work-mail	inbox-watch	no-change	example filter had nothing new
+2026-12-06T18:10:00-05:00	chief-of-staff	rules-drift	ok	example audit, no flags

@@ -1,0 +1,16 @@
+[
+  {
+    "source_id": "example-lead-a",
+    "bot": "lead-desk",
+    "routine": "morning-brief",
+    "status": "covered",
+    "first_seen": "2026-12-06T07:05:00-05:00"
+  },
+  {
+    "source_id": "example-mail-1",
+    "bot": "work-mail",
+    "routine": "inbox-watch",
+    "status": "covered",
+    "first_seen": "2026-12-06T08:00:00-05:00"
+  }
+]
